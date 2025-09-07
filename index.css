@@ -1,0 +1,86 @@
+/* ultra wide responsive start */
+@media screen and (max-width: 2560px) {
+    body{
+        background-color: rgb(252, 252, 104);
+    }
+    /* header css start */
+    /* header css end */
+}
+/* ultra wide responsive end */
+
+/* desktop responsive start */
+@media screen and (max-width: 1440px) {
+    body{
+        background-color: lightblue;
+    }
+}
+/* desktop responsive end */
+
+/* laptop responsive start */
+@media screen and (max-width: 1024px) {
+    body{
+        background-color: lightgreen;
+    }
+}
+/* laptop responsive end */
+
+/* tablet responsive start */
+@media screen and (max-width: 768px) {
+    body{
+        background-color: lightgoldenrodyellow;
+    }
+}
+/* tablet responsive end */
+
+/* mobile responsive start */
+@media (min-width: 320px) and (max-width: 767px) {
+    body{
+        background-color: lightpink;
+    }
+    /* header css start */
+    .header{
+        background-color: black;
+        color: white;
+        padding: 5px;
+    }
+    .header ul{
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+    .header a{
+        text-decoration: none;
+        color: white;
+        font-size: large;
+        font-weight: bold;
+    }
+    /* header css end */
+    /* content css start */
+    .content div{
+        border: 1px solid;
+        width: 90%;
+        margin-top: 1%;
+        margin-bottom: 1%;
+        margin-right: auto;
+        margin-left: auto;
+        text-align: center;
+        justify-content: center;
+    }
+    .content img{
+        width: 200px;
+        height: 200px;
+        padding: 5px;
+        float: none;
+    }
+    /* content css end */
+    
+    /* footer css start */
+    .footer{
+        background-color: #000;
+        color: white;
+        text-align: center;
+    }
+    /* footer css end */
+}
+/* mobile responsive end */
